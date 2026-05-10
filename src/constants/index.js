@@ -16,12 +16,15 @@ import latest3 from '../assets/latest-3.png';
 import latest4 from '../assets/latest-4.png';
 import getintouch from '../assets/getintouch.png';
 import thanku from '../assets/thanku.png';
+import cert1 from '../assets/cert1.png';
+import cert2 from '../assets/cert2.png';
+import barcode from '../assets/barcode.png';
 
 export const content = {
   // Navigation
   nav: {
     logo: "Farel Farensia",
-    links: ["Home", "About", "Contact"]
+    links: ["Home", "About", "Certificates", "Contact"]
   },
 
   // Hero Section
@@ -94,6 +97,13 @@ export const content = {
     description: "Selama menempuh perkuliahan di Program Studi Manajemen Sumber Daya Manusia, saya telah mengerjakan berbagai project dan praktikum yang berkaitan dengan pengembangan SDM, manajemen karir, analisis beban kerja, administrasi SDM, hingga observasi perusahaan"
   },
 
+  // Project Barcode Section
+  projectBarcode: {
+    title: "PROJECT DOCUMENTATION",
+    description: "Beberapa project dapat dilihat pada portofolio ini, dan untuk melihat dokumentasi maupun hasil project secara lebih lengkap dapat mengakses melalui scan barcode/QR yang tersedia.",
+    instruction: "Scan QR Code untuk melihat dokumentasi lengkap project"
+  },
+
   // Latest Project Section
   latestProject: {
     title: "Company Visit",
@@ -115,6 +125,27 @@ export const content = {
         description: "Mengunjungi museum Pelindo untuk memahami perjalanan perusahaan, inovasi yang dilakukan, serta kontribusi Pelindo terhadap pembangunan nasional."
       }
     ]
+  },
+
+  // Certificates Section
+  certificates: {
+    title: "CERTIFICATES",
+    description: "Berikut adalah beberapa sertifikat yang telah saya peroleh selama menempuh pendidikan dan mengikuti berbagai pelatihan untuk meningkatkan kompetensi di bidang Manajemen Sumber Daya Manusia.",
+    certificates: [
+      {
+        title: "Basic Human Resource Management",
+        issuer: "Politeknik Ketenagakerjaan",
+        date: "2024",
+        description: "Sertifikat pelatihan dasar manajemen SDM"
+      },
+      {
+        title: "Recruitment & Selection",
+        issuer: "LinkedIn Learning",
+        date: "2024",
+        description: "Sertifikat pelatihan rekrutmen dan seleksi karyawan"
+      }
+    ],
+    viewAllUrl: "https://drive.google.com/drive/folders/13XF7PpkzPBEKflyA8f_vtJK3AxfuZ7vy?usp=drive_link"
   },
 
   // Get In Touch Section
@@ -176,6 +207,9 @@ export const images = {
   latest2: latest2,
   latest3: latest3,
   latest4: latest4,
+  cert1: cert1,
+  cert2: cert2,
+  barcode: barcode,
   getInTouch: getintouch,
   thankYou: thanku
 };

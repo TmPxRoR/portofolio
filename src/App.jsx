@@ -7,7 +7,9 @@ import AboutMe from './components/AboutMe';
 import Education from './components/Education';
 import WorkExperience from './components/WorkExperience';
 import ProjectPortfolio from './components/ProjectPortfolio';
+import ProjectBarcode from './components/ProjectBarcode';
 import LatestProject from './components/LatestProject';
+import Certificates from './components/Certificates';
 import GetInTouch from './components/GetInTouch';
 import ThankYou from './components/ThankYou';
 
@@ -21,7 +23,9 @@ function App() {
       <Education />
       <WorkExperience />
       <ProjectPortfolio />
+      <ProjectBarcode />
       <LatestProject />
+      <Certificates />
       <GetInTouch />
       <ThankYou />
     </div>
