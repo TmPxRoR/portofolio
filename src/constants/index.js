@@ -24,7 +24,7 @@ export const content = {
   // Navigation
   nav: {
     logo: "Farel Farensia",
-    links: ["Home", "About", "Certificates", "Contact"]
+    links: ["Home", "About" , "Contact"]
   },
 
   // Hero Section
